@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Van bestelmail naar order, zonder overtypen - Yomi</title>
+  <meta name="description" content="Een AI-agent leest de bestelmails van REGN, controleert ze en zet de order in AFAS. Bij twijfel beslist de binnendienst." />
+  <link rel="canonical" href="https://yomi.nl/werk/regn-orderagent.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://yomi.nl/werk/regn-orderagent.html" />
+  <meta property="og:title" content="Van bestelmail naar order, zonder overtypen - Yomi" />
+  <meta property="og:description" content="Een AI-agent leest de bestelmails van REGN, controleert ze en zet de order in AFAS. Bij twijfel beslist de binnendienst." />
+  <meta property="og:image" content="https://yomi.nl/assets/deel.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icoon.svg" />
+  <link rel="apple-touch-icon" href="/assets/icoon.png" />
+  <meta name="theme-color" content="#0047ff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/site.css?v=20261224" />
+  <script src="/assets/bol.js" defer></script>
+</head>
+
+<body>
+  <a href="#main" class="skip">Direct naar inhoud</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Yomi home"><img src="/assets/logo-wit.svg" alt="" width="440" height="160" /></a>
+      <a class="back" href="/#werk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5M11 18l-6-6 6-6" />
+        </svg>
+        Alle cases
+      </a>
+      <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraag%20over%20de%20case%20Van%20bestelmail%20naar%20order%2C%20zonder%20overtypen">
+        Vraag hierover stellen</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero vlak">
+      <div class="wrap case-grid">
+        <div>
+        <div class="meta-line">
+          <span class="pill">AI-agent + orderverwerking</span>
+          <span class="pill">REGN, onderdeel van IGM</span>
+        </div>
+        <h1>Van bestelmail naar order, zonder overtypen</h1>
+        <p class="lede">Dealers van REGN bestellen zoals het hun uitkomt: een PDF, een Excel, een foto of een paar regels in een mail. Een AI-agent leest die bestelling, controleert hem en zet de order in AFAS. Alleen bij twijfel komt er een mens aan te pas.</p>
+        </div>
+        <div class="slot" data-bol="lussen" data-invers data-maat=".47"></div>
+        <div class="metrics">
+          <div><strong>20+</strong><span>Controles per bestelling</span></div>
+          <div><strong>AFAS</strong><span>Order direct in het ERP</span></div>
+          <div><strong>1</strong><span>Dossier per order, van mail tot boeking</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Het vraagstuk</h2>
+        </div>
+        <div class="prose">
+          <p>Een merk dat via dealers verkoopt, groeit met elke bestelling. Maar elke bestelling betekent ook werk: mail openen, artikelcodes overnemen, klant en afleveradres opzoeken, voorraad en leverdatum nakijken. Dat vraagt kennis van klant en product, en die gaat op aan overtypen.</p>
+          <p>Fouten zijn duur. Een verkeerd adres, een gemiste regel of een dubbele order merk je pas als het pakket onderweg is. Dealers laten overstappen op een vast bestelformulier klinkt logisch, maar legt het probleem bij de klant. De agent draait dat om: de dealer bestelt zoals hij gewend is, het systeem past zich aan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="afspraken waarde">
+      <div class="wrap">
+        <h2>Meer orders, zonder meer overtypen.</h2>
+        <dl><div><dt>Ruimte om te groeien</dt><dd>Meer bestellingen hoeven niet te betekenen dat er meer mails worden overgetypt.</dd></div><div><dt>Tijd voor de dealer</dt><dd>De binnendienst richt zich op advies, uitzonderingen en klanten die iemand willen spreken.</dd></div><div><dt>Een order die klopt</dt><dd>Elke bestelling krijgt dezelfde controles, op een rustige dinsdag en op een drukke vrijdagmiddag.</dd></div></dl>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Wat ik gebouwd heb</h2>
+        </div>
+        <ul class="build-list">
+          <li><span>Een lezer voor bestelmails met PDF, Excel, foto of gewone tekst. Hij herkent klant, referentie, artikelen, aantallen, adres en gewenste leverdatum.</span></li>
+          <li><span>Bewijs bij elk gegeven. De agent citeert de bron, en vaste controles kijken of het er ook echt staat en of het in AFAS bestaat.</span></li>
+          <li><span>Meer dan twintig controles vóór de boeking, waaronder dubbele orders, voorraad, prijs, krediet en leverdag.</span></li>
+          <li><span>Een directe boeking in AFAS, die daarna wordt teruggelezen: juiste klant, artikelen, aantallen, adres en datum.</span></li>
+          <li><span>Een overdracht aan de binnendienst bij twijfel, met de reden en de open vraag erbij. De agent gokt niet.</span></li>
+          <li><span>Een overzicht waarin je per aanvraag de mail, de controles en de uitkomst terugziet.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Hoe het werkt</h2>
+        </div>
+        <div class="flow">
+          <div><h4>Binnen</h4><strong>Bestelmail</strong><p>Tekst, PDF, Excel of foto</p></div>
+          <div><h4>Begrijpen</h4><strong>AI leest de order</strong><p>Met de bron als bewijs</p></div>
+          <div><h4>Controleren</h4><strong>20+ checks</strong><p>Op regels en data uit AFAS</p></div>
+          <div><h4>Boeken</h4><strong>Order in AFAS</strong><p>Of naar een collega</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <div class="sec-head">
+            <h2>Wat het opleverde</h2>
+          </div>
+          <div class="prose">
+          <p>De agent boekt echte dealerbestellingen in AFAS. Voor die orders vervalt het overtypen. De binnendienst houdt de uitzonderingen en de orderbevestiging in eigen hand, en ziet per bestelling waarom iets wel of niet is geboekt.</p>
+          <p>De waarde gaat verder dan orderinvoer. Elke uitzondering laat zien waar klantgegevens, adressen of afspraken niet compleet zijn. Zo wordt het proces met elke correctie beter. En dezelfde aanpak past op ander werk dat per mail binnenkomt en in een systeem moet landen.</p>
+        </div>
+          <div class="note">
+            <p>Niet elke bestelling gaat automatisch door. Bij twijfel stopt de agent en neemt een medewerker het over. Klantgegevens, prijzen en ordervolumes staan niet op deze pagina.</p>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Uitgangspunten</h3>
+          <ul>
+            <li><span aria-hidden="true">&#10003;</span>De dealer hoeft niets te veranderen</li>
+            <li><span aria-hidden="true">&#10003;</span>AI leest, vaste regels controleren</li>
+            <li><span aria-hidden="true">&#10003;</span>Twijfel gaat altijd naar een mens</li>
+            <li><span aria-hidden="true">&#10003;</span>Nooit dezelfde order twee keer</li>
+            <li><span aria-hidden="true">&#10003;</span>Elke stap terug te vinden</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Gebouwd met</h2>
+        </div>
+        <ul class="stack">
+          <li><img class="breed" src="/logos/tools/afas.png" alt="AFAS" width="204" height="30" loading="lazy"></li>
+          <li><img src="/logos/tools/openai.svg" alt="" width="24" height="24" loading="lazy"><span>OpenAI</span></li>
+          <li><img src="/logos/tools/vercel.svg" alt="" width="24" height="24" loading="lazy"><span>Vercel Workflow</span></li>
+          <li><img src="/logos/tools/nextdotjs.svg" alt="" width="24" height="24" loading="lazy"><span>Next.js</span></li>
+          <li><img src="/logos/tools/typescript.svg" alt="" width="24" height="24" loading="lazy"><span>TypeScript</span></li>
+          <li><img src="/logos/tools/supabase.svg" alt="" width="24" height="24" loading="lazy"><span>Supabase</span></li>
+          <li><span>Microsoft Outlook</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-cta">
+      <div class="wrap">
+        <div class="cta-panel">
+          <div>
+            <h2>Herkenbaar vraagstuk?</h2>
+            <p>Stuur kort welke systemen meedoen en waar het vastloopt. Dan krijg je een eerlijk antwoord over de beste
+              eerste stap, ook als dat is dat je mij niet nodig hebt.</p>
+          </div>
+          <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraagstuk%20via%20yomi.nl">Mail Jordi</a>
+        </div>
+        <a class="next-case" href="./cookandpan-databricks.html">
+          <div>
+            <small>Volgende case</small>
+            <strong>Een datalaag die zelf in actie komt voor de klant</strong>
+          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>&copy; 2026 Yomi, Jordi ter Woord</span><span>Datafundament, AI-workflows en interne tools</span>
+    </div>
+  </footer>
+</body>
+
+</html>
+

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grip op AI: per vraag het juiste model - Yomi</title>
+  <meta name="description" content="Een open source router die per vraag bepaalt welk AI-model mag antwoorden, op basis van data, risico en kosten." />
+  <link rel="canonical" href="https://yomi.nl/werk/modelrouter.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://yomi.nl/werk/modelrouter.html" />
+  <meta property="og:title" content="Grip op AI: per vraag het juiste model - Yomi" />
+  <meta property="og:description" content="Een open source router die per vraag bepaalt welk AI-model mag antwoorden, op basis van data, risico en kosten." />
+  <meta property="og:image" content="https://yomi.nl/assets/deel.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icoon.svg" />
+  <link rel="apple-touch-icon" href="/assets/icoon.png" />
+  <meta name="theme-color" content="#0047ff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/site.css?v=20261224" />
+  <script src="/assets/bol.js" defer></script>
+</head>
+
+<body>
+  <a href="#main" class="skip">Direct naar inhoud</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="Yomi home"><img src="/assets/logo-wit.svg" alt="" width="440" height="160" /></a>
+      <a class="back" href="/#werk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5M11 18l-6-6 6-6" />
+        </svg>
+        Alle cases
+      </a>
+      <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraag%20over%20de%20case%20Grip%20op%20AI%3A%20per%20vraag%20het%20juiste%20model">
+        Vraag hierover stellen</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero vlak">
+      <div class="wrap case-grid">
+        <div>
+        <div class="meta-line">
+          <span class="pill">AI-infrastructuur</span>
+          <span class="pill">Eigen project</span>
+        </div>
+        <h1>Grip op AI: per vraag het juiste model</h1>
+        <p class="lede">AI is in veel bedrijven al binnen, alleen weet niemand precies waar. Medewerkers kiezen zelf een model, plakken er bedrijfsdata in en de rekening komt later. Deze router legt die keuze terug bij het bedrijf.</p>
+        </div>
+        <div class="slot" data-bol="lussen" data-invers data-maat=".4"></div>
+        <div class="metrics">
+          <div><strong>3</strong><span>Checks vooraf: data, risico en kosten</span></div>
+          <div><strong>17</strong><span>Proefverzoeken met vaste uitkomst</span></div>
+          <div><strong>0</strong><span>Vragen of beelden in de logs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Het vraagstuk</h2>
+        </div>
+        <div class="prose">
+          <p>Het duurste model voor elke vraag is verspilling. Het goedkoopste model voor een juridische vraag is een risico. En sommige gegevens mogen helemaal niet naar een extern model. Met tien gebruikers los je dat op met een afspraak. Met honderden medewerkers en agents werkt dat niet meer.</p>
+          <p>De gewone reflex is AI dan maar verbieden, of alles toestaan. Verbieden kost je het voordeel, alles toestaan kost je de controle. Daartussen hoort een plek waar het bedrijf één keer vastlegt wat mag.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="afspraken waarde">
+      <div class="wrap">
+        <h2>AI opschalen zonder de controle kwijt te raken.</h2>
+        <dl><div><dt>Kosten die je vooraf kent</dt><dd>Eenvoudig werk gaat naar een licht model, zwaar werk naar een sterk model. Boven je limiet stopt het.</dd></div><div><dt>Data die binnen blijft</dt><dd>Afgeschermde gegevens worden tegengehouden voordat er een model aan te pas komt.</dd></div><div><dt>Vrij om te wisselen</dt><dd>Komt er een beter of goedkoper model, dan pas je één regel aan. Je tools blijven gelijk.</dd></div></dl>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Wat ik gebouwd heb</h2>
+        </div>
+        <ul class="build-list">
+          <li><span>Een controle vooraf die afgeschermde gegevens tegenhoudt voordat er een model aan te pas komt.</span></li>
+          <li><span>Een indeling op risico en moeilijkheid. Duidelijke verzoeken worden zonder extra modelkosten verdeeld.</span></li>
+          <li><span>Aparte routes voor tekst en beeld, op basis van wat er echt is meegestuurd.</span></li>
+          <li><span>Een kostenlimiet die een verzoek liever weigert dan stilletjes een te licht model kiest.</span></li>
+          <li><span>Een beheerdersakkoord voor wie toch een specifiek model wil afdwingen.</span></li>
+          <li><span>Een koppeling (MCP) waarmee Codex en Claude Code de router kunnen gebruiken.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Hoe het werkt</h2>
+        </div>
+        <div class="flow">
+          <div><h4>Verzoek</h4><strong>Tekst of beeld</strong><p>Echte inhoud telt</p></div>
+          <div><h4>Regels</h4><strong>Mag dit?</strong><p>Data, risico en rechten</p></div>
+          <div><h4>Keuze</h4><strong>Passend model</strong><p>Snel, sterk of zwaar</p></div>
+          <div><h4>Grens</h4><strong>Kostenlimiet</strong><p>Anders weigeren</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <div class="sec-head">
+            <h2>Wat het opleverde</h2>
+          </div>
+          <div class="prose">
+          <p>Er ligt een werkend voorbeeld van AI-beleid dat je kunt uitvoeren, in plaats van een document dat niemand leest. Alle 17 proefverzoeken krijgen de verwachte route en de regels zijn door iedereen na te lezen.</p>
+          <p>Een organisatie kan hierop voortbouwen met eigen regels, modellen en budgetten. De code staat openbaar op GitHub, met documentatie over beveiliging, kosten en uitrol.</p>
+        </div>
+          <div class="note">
+            <p>Dit is een eigen project, geen klantopdracht. Standaard staat de router in proefstand en roept hij geen modellen aan.</p>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Uitgangspunten</h3>
+          <ul>
+            <li><span aria-hidden="true">&#10003;</span>Het bedrijf bepaalt de regels</li>
+            <li><span aria-hidden="true">&#10003;</span>Gevoelige data standaard dicht</li>
+            <li><span aria-hidden="true">&#10003;</span>Kosten vooraf begrensd</li>
+            <li><span aria-hidden="true">&#10003;</span>Geen vraag of beeld in de logs</li>
+            <li><span aria-hidden="true">&#10003;</span>Open source onder MIT-licentie</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Gebouwd met</h2>
+        </div>
+        <ul class="stack">
+          <li><img src="/logos/tools/nextdotjs.svg" alt="" width="24" height="24" loading="lazy"><span>Next.js</span></li>
+          <li><img src="/logos/tools/javascript.svg" alt="" width="24" height="24" loading="lazy"><span>JavaScript</span></li>
+          <li><img src="/logos/tools/vercel.svg" alt="" width="24" height="24" loading="lazy"><span>Vercel AI Gateway</span></li>
+          <li><img src="/logos/tools/openai.svg" alt="" width="24" height="24" loading="lazy"><span>OpenAI</span></li>
+          <li><img src="/logos/tools/googlegemini.svg" alt="" width="24" height="24" loading="lazy"><span>Gemini</span></li>
+          <li><img src="/logos/tools/modelcontextprotocol.svg" alt="" width="24" height="24" loading="lazy"><span>MCP</span></li>
+          <li><img src="/logos/tools/github.svg" alt="" width="24" height="24" loading="lazy"><span>GitHub</span></li>
+        </ul>
+        <div class="note">
+          <p><a href="https://github.com/juukan/vercel-ai-gateway-enterprise-router">Bekijk de code op GitHub</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-cta">
+      <div class="wrap">
+        <div class="cta-panel">
+          <div>
+            <h2>Herkenbaar vraagstuk?</h2>
+            <p>Stuur kort welke systemen meedoen en waar het vastloopt. Dan krijg je een eerlijk antwoord over de beste
+              eerste stap, ook als dat is dat je mij niet nodig hebt.</p>
+          </div>
+          <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraagstuk%20via%20yomi.nl">Mail Jordi</a>
+        </div>
+        <a class="next-case" href="./inkoopvergelijk.html">
+          <div>
+            <small>Volgende case</small>
+            <strong>Sterker aan tafel met 3,4 miljoen artikelregels</strong>
+          </div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>&copy; 2026 Yomi, Jordi ter Woord</span><span>Datafundament, AI-workflows en interne tools</span>
+    </div>
+  </footer>
+</body>
+
+</html>
+
