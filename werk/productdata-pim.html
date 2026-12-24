@@ -5,18 +5,21 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Eén productwaarheid voor catalogus, verkoop en inkoop - Yomi</title>
-  <meta name="description" content="Artikelen, leveranciersaanbiedingen en verkoopuitingen werden door elkaar gebruikt alsof het hetzelfde was. Dat gaat goed tot je gaat exporteren naar een webshop of een dealerfeed." />
+  <meta name="description" content="Een PIM die product, leveranciersaanbod en verkooptekst gescheiden houdt. Per artikel zie je of het klaar is voor publicatie." />
   <link rel="canonical" href="https://yomi.nl/werk/productdata-pim.html" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://yomi.nl/werk/productdata-pim.html" />
   <meta property="og:title" content="Eén productwaarheid voor catalogus, verkoop en inkoop - Yomi" />
-  <meta property="og:description" content="Artikelen, leveranciersaanbiedingen en verkoopuitingen werden door elkaar gebruikt alsof het hetzelfde was. Dat gaat goed tot je gaat exporteren naar een webshop of een dealerfeed." />
-  <meta property="og:image" content="https://yomi.nl/logos/yomi-logo.png" />
-  <link rel="icon" type="image/png" href="../logos/yomi-logo.png" />
+  <meta property="og:description" content="Een PIM die product, leveranciersaanbod en verkooptekst gescheiden houdt. Per artikel zie je of het klaar is voor publicatie." />
+  <meta property="og:image" content="https://yomi.nl/assets/deel.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icoon.svg" />
+  <link rel="apple-touch-icon" href="/assets/icoon.png" />
+  <meta name="theme-color" content="#0047ff" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles/case.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/site.css" />
+  <script src="/assets/bol.js" defer></script>
 </head>
 
 <body>
@@ -24,7 +27,7 @@
 
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/" aria-label="Yomi home"><img src="../logos/yomi-logo.png" alt="" /></a>
+      <a class="brand" href="/" aria-label="Yomi home"><img src="/assets/logo-wit.svg" alt="" width="440" height="160" /></a>
       <a class="back" href="/#werk">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
           stroke-linejoin="round" aria-hidden="true">
@@ -32,27 +35,28 @@
         </svg>
         Alle cases
       </a>
-      <a class="btn btn-primary" href="mailto:jordi@yomi.nl?subject=Vraag%20over%20de%20case%20E%C3%A9n%20productwaarheid%20voor%20catalogus%2C%20verkoop%20en%20inkoop">
-        Vraag hierover stellen
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-      </a>
+      <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraag%20over%20de%20case%20E%C3%A9n%20productwaarheid%20voor%20catalogus%2C%20verkoop%20en%20inkoop">
+        Vraag hierover stellen</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="case-hero">
-      <div class="wrap">
+    <section class="case-hero vlak">
+      <div class="wrap case-grid">
+        <div>
         <div class="meta-line">
           <span class="pill">Productdata + AI-verrijking</span>
-          <span class="pill">IGM PIM &middot; REGN</span>
-          <span class="live"><span class="dot" aria-hidden="true"></span>Live intern</span>
+          <span class="pill">IGM PIM · REGN</span>
+          <span class="status status-live">Live intern</span>
         </div>
-        <h1>E&eacute;n productwaarheid voor catalogus, verkoop en inkoop</h1>
+        <h1>Eén productwaarheid voor catalogus, verkoop en inkoop</h1>
         <p class="lede">Artikelen, leveranciersaanbiedingen en verkoopuitingen werden door elkaar gebruikt alsof het hetzelfde was. Dat gaat goed tot je gaat exporteren naar een webshop of een dealerfeed. Er staat nu een PIM waarin die drie betekenissen expliciet gescheiden blijven.</p>
+        </div>
+        <div class="slot" data-bol="bol" data-invers data-maat=".47"></div>
         <div class="metrics">
           <div><strong>3</strong><span>Gescheiden productbetekenissen</span></div>
           <div><strong>1</strong><span>Brug tussen catalogus en verkoop</span></div>
-          <div><strong>AFAS</strong><span>Blijft financi&euml;le waarheid</span></div>
+          <div><strong>AFAS</strong><span>Blijft financiële waarheid</span></div>
         </div>
       </div>
     </section>
@@ -60,7 +64,6 @@
     <section>
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-no">01</div>
           <h2>Het vraagstuk</h2>
         </div>
         <div class="prose">
@@ -73,16 +76,15 @@
     <section>
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-no">02</div>
           <h2>Wat ik gebouwd heb</h2>
         </div>
         <ul class="build-list">
-          <li><b>01</b><span>Een productmodel met drie strikt gescheiden begrippen: neutraal basisproduct, leveranciersaanbieding en verkoopuiting, met &eacute;&eacute;n expliciete brug ertussen die geen catalogusdata kopieert.</span></li>
-          <li><b>02</b><span>Een harde grens dat leveranciersdata nooit in publieke feeds, exports of prijsloze cataloguscontracten terechtkomt.</span></li>
-          <li><b>03</b><span>Een compleetheidsstatus per artikel: welk veld, welk beeld, welk document of welk ETIM-kenmerk ontbreekt, met een eigenaar erbij.</span></li>
-          <li><b>04</b><span>AI-verrijking voor content en productbeeld, waarbij elk gegenereerd resultaat als kandidaat in een reviewrij komt en nooit rechtstreeks publiceert.</span></li>
-          <li><b>05</b><span>Assets en documenten gekoppeld aan de juiste variant, in plaats van aan een map met een bestandsnaam die ooit klopte.</span></li>
-          <li><b>06</b><span>Rollen en feature flags waarmee inkoopmutaties apart afgeschermd blijven van de rest van de applicatie.</span></li>
+          <li><span>Een productmodel met drie strikt gescheiden begrippen: neutraal basisproduct, leveranciersaanbieding en verkoopuiting, met één koppeling ertussen die geen catalogusdata kopieert.</span></li>
+          <li><span>Een harde grens: leveranciersdata komt nooit in publieke feeds, exports of catalogi zonder prijzen terecht.</span></li>
+          <li><span>Een compleetheidsstatus per artikel: welk veld, welk beeld, welk document of welk ETIM-kenmerk ontbreekt, met een eigenaar erbij.</span></li>
+          <li><span>AI-verrijking voor content en productbeeld, waarbij elk gegenereerd resultaat als kandidaat in een reviewrij komt en nooit rechtstreeks publiceert.</span></li>
+          <li><span>Assets en documenten gekoppeld aan de juiste variant, in plaats van aan een map met een bestandsnaam die ooit klopte.</span></li>
+          <li><span>Rollen en instellingen die wijzigingen door inkoop afschermen van de rest van de applicatie.</span></li>
         </ul>
       </div>
     </section>
@@ -90,11 +92,10 @@
     <section>
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-no">03</div>
           <h2>Hoe het werkt</h2>
         </div>
         <div class="flow">
-          <div><h4>Bron</h4><strong>AFAS en leveranciers</strong><p>Financi&euml;le en artikelwaarheid</p></div>
+          <div><h4>Bron</h4><strong>AFAS en leveranciers</strong><p>Financiële en artikelwaarheid</p></div>
           <div><h4>PIM</h4><strong>Verrijking en assets</strong><p>Content, ETIM, relaties</p></div>
           <div><h4>Review</h4><strong>Mens keurt goed</strong><p>AI levert kandidaten</p></div>
           <div><h4>Export</h4><strong>Web, dealer, feed</strong><p>Alleen wat publicatieklaar is</p></div>
@@ -106,12 +107,11 @@
       <div class="wrap split">
         <div>
           <div class="sec-head">
-            <div class="sec-no">04</div>
             <h2>Wat het opleverde</h2>
           </div>
           <div class="prose">
-            <p>De vraag welk product publicatieklaar is, is nu per artikel te beantwoorden. Dat is de saaie voorwaarde waar iedereen overheen stapt als het over AI gaat, en tegelijk de reden dat AI-content hier w&eacute;l gebruikt kan worden.</p>
-            <p>Door AFAS financieel leidend te houden en de PIM alleen over publicatie te laten beslissen, blijft de discussie over prijzen weg uit de contentlaag. Dat scheelt een categorie fouten die achteraf altijd duur is.</p>
+            <p>De vraag welk product publicatieklaar is, is nu per artikel te beantwoorden. Een saaie voorwaarde, maar daardoor is AI-content hier wel bruikbaar.</p>
+            <p>Door AFAS financieel leidend te houden en de PIM alleen over publicatie te laten beslissen, blijft de discussie over prijzen weg uit de contentlaag. Dat voorkomt fouten die achteraf duur zijn.</p>
           </div>
           <div class="note">
             <p>Interne applicatie achter authenticatie. De inrichting is beschreven op productniveau; artikeldata, prijzen en leveranciersnamen staan hier niet.</p>
@@ -124,7 +124,7 @@
             <li><span aria-hidden="true">&#10003;</span>Leveranciersdata nooit in publieke feeds</li>
             <li><span aria-hidden="true">&#10003;</span>AI levert kandidaten, mensen keuren goed</li>
             <li><span aria-hidden="true">&#10003;</span>Compleetheid per artikel zichtbaar</li>
-            <li><span aria-hidden="true">&#10003;</span>Inkoopmutaties apart afgeschermd</li>
+            <li><span aria-hidden="true">&#10003;</span>Wijzigingen door inkoop apart afgeschermd</li>
           </ul>
         </div>
       </div>
@@ -133,7 +133,6 @@
     <section>
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-no">05</div>
           <h2>Gebouwd met</h2>
         </div>
         <div class="stack">
@@ -157,7 +156,7 @@
             <p>Stuur kort welke systemen meedoen en waar het vastloopt. Dan krijg je een eerlijk antwoord over de beste
               eerste stap, ook als dat is dat je mij niet nodig hebt.</p>
           </div>
-          <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraagstuk%20via%20yomi.nl">Mail Jordi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          <a class="btn" href="mailto:jordi@yomi.nl?subject=Vraagstuk%20via%20yomi.nl">Mail Jordi</a>
         </div>
         <a class="next-case" href="./bonusadministratie.html">
           <div>
@@ -172,8 +171,7 @@
 
   <footer class="footer">
     <div class="wrap">
-      <div>Yomi &copy; 2026 - Jordi ter Woord</div>
-      <div>Datafundament - Systeemintegratie - AI in productie</div>
+      <span>&copy; 2026 Yomi, Jordi ter Woord</span><span>Datafundament, AI-workflows en interne tools</span>
     </div>
   </footer>
 </body>
